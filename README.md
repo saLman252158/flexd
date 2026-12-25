@@ -4,7 +4,7 @@ Online store for FLEXD, a perfume oil brand in Bangladesh. Custom WordPress and 
 
 **[Visit the live store](https://flexdperfume.com)**
 
-![FLEXD product page on a laptop](mockups/preview/01-hero.jpg)
+![FLEXD front page on a laptop](mockups/preview/01-hero.jpg)
 
 ## The project
 
@@ -17,10 +17,12 @@ Online store for FLEXD, a perfume oil brand in Bangladesh. Custom WordPress and 
 ## Screens
 
 ![Front page](mockups/preview/02-home.jpg)
-![Shop and product page](mockups/preview/03-shop.jpg)
-![Type and colour](mockups/preview/04-system.jpg)
+![Product page on a laptop](mockups/preview/03-product.jpg)
+![Shop and product page](mockups/preview/04-shop.jpg)
 ![Shop on a phone](mockups/preview/05-phone.jpg)
-![Mobile screens](mockups/preview/06-mobile.jpg)
+![Type and colour](mockups/preview/06-system.jpg)
+![Shop on a tablet](mockups/preview/07-tablet.jpg)
+![Front page and product page on phones](mockups/preview/08-mobile.jpg)
 
 ## What's in this repo
 
@@ -39,3 +41,4 @@ FLEXD is a working shop, so this is a selection of the front-end code and won't 
 - Type is [Google Sans Flex](https://fonts.google.com/specimen/Google+Sans+Flex), with the ৳ sign from Noto Sans Bengali. Both use the SIL Open Font License.
 - Perfume names on the site belong to their owners. FLEXD is not connected with them.
 - The FLEXD name, logo, photos and code are shown as portfolio work and are not licensed for reuse.
+- Device scenes in the mockups are from the Sandina pack by AfterMockup.
