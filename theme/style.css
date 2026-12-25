@@ -1,0 +1,18 @@
+/*
+Theme Name: FLEXD
+Theme URI: https://github.com/saLman252158/flexd
+Author: FLEXD
+Description: Custom editorial storefront theme for FLEXD — perfume oil, Bangladesh. Material 3 token substrate with an editorial layer on top; WooCommerce for catalogue, cart, checkout and orders.
+Version: 0.1.0
+Requires at least: 6.5
+Requires PHP: 8.1
+License: Proprietary
+Text Domain: flexd
+*/
+
+/*
+ * This file exists for the WordPress theme header only.
+ * Real styles live in assets/css/ and are enqueued from functions.php:
+ *   tokens.css  — design tokens exported from the Figma FLEXD collection
+ *   base.css    — reset, type scale, editorial display type, primitives
+ */

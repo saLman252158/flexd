@@ -1,0 +1,53 @@
+/*
+ * FLEXD — webfonts (self-hosted)
+ * ---------------------------------------------------------------------------
+ * Google Sans Flex, variable, wght 100..900. Released by Google under the SIL
+ * Open Font License in Nov 2025, so it is ours to self-host.
+ *
+ * Self-hosted rather than pulled from the Google Fonts CDN: one less
+ * third-party connection, and latency from Bangladesh is materially better off
+ * our own origin/CDN. Total ~84 KB, and latin-ext only downloads if a page
+ * actually uses those codepoints.
+ *
+ * THE TAKA SIGN: Google Sans Flex ships no Bengali coverage, and ৳ (U+09F3)
+ * appears on nearly every page of a BDT storefront. The third @font-face below
+ * is Noto Sans Bengali subsetted to that ONE glyph (3.9 KB) and declared under
+ * the SAME family name with a unicode-range scoped to U+09F3 — the browser
+ * composites it into the family automatically, so `৳ 280` renders correctly
+ * with no markup, no span wrappers and no fallback-font mismatch.
+ *
+ * Weight 100 matters: the editorial display type is hairline Thin.
+ */
+
+/* --- Google Sans Flex: latin --------------------------------------------- */
+@font-face {
+	font-family: "Google Sans Flex";
+	font-style: normal;
+	font-weight: 100 900;
+	font-stretch: 100%;
+	font-display: swap;
+	src: url("../fonts/google-sans-flex-latin.woff2") format("woff2");
+	unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* --- Google Sans Flex: latin-ext ----------------------------------------- */
+@font-face {
+	font-family: "Google Sans Flex";
+	font-style: normal;
+	font-weight: 100 900;
+	font-stretch: 100%;
+	font-display: swap;
+	src: url("../fonts/google-sans-flex-latin-ext.woff2") format("woff2");
+	unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* --- ৳ only (Noto Sans Bengali, subsetted to U+09F3) --------------------- */
+@font-face {
+	font-family: "Google Sans Flex";
+	font-style: normal;
+	font-weight: 100 900;
+	font-stretch: 100%;
+	font-display: swap;
+	src: url("../fonts/taka-sign.woff2") format("woff2");
+	unicode-range: U+09F3;
+}
